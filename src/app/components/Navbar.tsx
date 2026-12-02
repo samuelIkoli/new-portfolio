@@ -8,7 +8,6 @@ const navigation = [
     { name: 'Resume', href: '/resume', current: false },
     { name: 'Contact', href: '/contact', current: false },
     { name: 'Donate', href: '/donate', current: false },
-    { name: 'Virtually.Sam', href: '#', current: false },
 ]
 
 function classNames(...classes: string[]) {
