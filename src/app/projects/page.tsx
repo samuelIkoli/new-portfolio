@@ -20,11 +20,29 @@ const Projects: React.FC = () => {
             technologies: ['Typescript', 'NodeJS', 'NextJS', 'PostgreSQL'],
         },
         {
-            title: 'AI Chatbot',
+            title: 'Waiter Aider',
+            description: 'QR table ordering for restaurants and bars. Guests scan the QR code on their table, browse the live menu, then order and pay from their phone with Paystack (card, bank transfer, USSD). Orders go straight to kitchen and bar screens, waiters see a live floor view, and owners get a live dashboard and an append-only audit log. Multi-venue data is isolated at the database layer, and all money is handled in integer kobo with exact VAT and service-charge rounding. Built for a pilot in Abuja.',
+            technologies: ['TypeScript', 'NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'Socket.IO', 'Paystack'],
+            githubLink: 'https://github.com/samuelIkoli/waiter-aider'
+        },
+        {
+            title: 'Stakehold',
+            description: 'Built for the MLH Solana hackathon. Players stake SOL on a daily habit and submit proof each day: a live photo with a random pose, a gym check-in with GPS, or Duolingo XP. Code checks the hard facts and a Gemini-powered AI referee judges each photo. Miss a day and you are eliminated. At the end, a Solana program pays the survivors the whole pot, including the stakes of everyone who dropped out. Every verdict is recorded onchain.',
+            technologies: ['TypeScript', 'Next.js', 'Rust', 'Solana', 'Anchor', 'Google Gemini', 'Prisma'],
+            githubLink: 'https://github.com/samuelIkoli/stakehold'
+        },
+        {
+            title: 'Telex Support AI',
             description: 'Leveraging Retrieval-Augmented Generation (RAG) and Google Gemini as the Large Language Model (LLM) to develop a Support AI that processes documents and text inputs from companies, enabling it to provide accurate, context-aware responses to customer inquiries.',
             technologies: ['GoLang', 'Gin', 'Google Gemini', 'MongoDB'],
-            githubLink: 'https://github.com/thegreenwebfoundation/co2.js'
+            githubLink: 'https://github.com/samuelIkoli/support-ai'
 
+        },
+        {
+            title: 'PDF Cracker',
+            description: 'Python command-line tool that recovers the password of a PDF protected with a numeric PIN of known length. It brute-forces every combination, either across a chosen start-to-end range or from all zeros to all nines.',
+            technologies: ['Python', 'PyCryptodome', 'CLI'],
+            githubLink: 'https://github.com/samuelIkoli/pdfCracker'
         },
         {
             title: 'Open Source Contribution',
